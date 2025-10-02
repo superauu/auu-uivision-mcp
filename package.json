@@ -1,0 +1,60 @@
+{
+  "name": "auu-uivision-mcp",
+  "version": "1.0.3",
+  "description": "MCP server for analyzing software UI screenshots using Google Gemini API with support for multiple models including gemini-2.0-flash",
+  "main": "dist/index.js",
+  "bin": {
+    "auu-uivision-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "dev:watch": "nodemon --exec ts-node src/index.ts",
+    "prepublishOnly": "npm run build",
+    "test": "node final-test.js"
+  },
+  "keywords": [
+    "mcp",
+    "ui",
+    "vision",
+    "gemini",
+    "screenshot",
+    "analysis",
+    "interface",
+    "design",
+    "accessibility",
+    "model-context-protocol"
+  ],
+  "author": "Auu",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/auu-uivision-mcp/auu-uivision-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/auu-uivision-mcp/auu-uivision-mcp/issues"
+  },
+  "homepage": "https://github.com/auu-uivision-mcp/auu-uivision-mcp#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "@modelcontextprotocol/sdk": "^1.18.2",
+    "dotenv": "^17.2.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
