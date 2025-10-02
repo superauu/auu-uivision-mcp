@@ -45,7 +45,7 @@ npx auu-uivision-mcp
 ### Development Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/superauu/auu-uivision-mcp.git
 cd auu-uivision-mcp
 npm install
 npm run build

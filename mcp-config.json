@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "uivision-analyzer": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "C:\\codes\\Auu.UiVision.Mcp",
+      "env": {
+        "GEMINI_API_KEY": "your_gemini_api_key_here",
+        "GEMINI_MODEL": "gemini-2.0-flash"
+      }
+    }
+  }
+}
